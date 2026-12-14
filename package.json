@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.1.0",
   "type": "module",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "description": "Convert any image into deterministic pixel art and a complete, printable knitting pattern.",
   "workspaces": [
     "packages/*",

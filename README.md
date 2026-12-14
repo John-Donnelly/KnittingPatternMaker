@@ -1,7 +1,7 @@
 # Knitting Pattern Maker
 
 [![CI](https://github.com/John-Donnelly/KnittingPatternMaker/actions/workflows/ci.yml/badge.svg)](https://github.com/John-Donnelly/KnittingPatternMaker/actions/workflows/ci.yml)
-![License metadata: MIT vs UNLICENSED](https://img.shields.io/badge/license-MIT%20vs%20UNLICENSED-orange.svg)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 
 <p align="center">
@@ -202,11 +202,7 @@ and security surface; do not infer that it exists from the current `plan` fields
 
 ## Licence and privacy
 
-Licensing metadata is currently inconsistent: the tracked [LICENSE](LICENSE)
-file contains the **MIT License** (Copyright © 2026 John Donnelly), while the
-root `package.json` declares `"license": "UNLICENSED"`. Resolve this repository
-metadata conflict before relying on the badge or treating the project as
-published under MIT.
+Released under the [MIT License](LICENSE).
 
 [PRIVACY.md](PRIVACY.md) describes the service-data model. Uploaded images are
 intended to be processed for pattern generation rather than retained as account
